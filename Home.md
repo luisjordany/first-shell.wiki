@@ -2,7 +2,7 @@
 
 In this site you´ll found  all information about create a calculator basaded in kernel of bare bones to osdev.org.
 
-All information is in Spanish version only, but, you will found mor information in the oficial page 
+All information is in Spanish version only, but, you will found more information in the oficial page 
 
 [OSdev.org](http://wiki.osdev.org/Expanded_Main_Page)
 
